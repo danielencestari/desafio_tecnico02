@@ -1,0 +1,34 @@
+# Binários
+/load-tester
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Arquivos de teste
+*.test
+
+# Output de cobertura
+*.out
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs e relatórios de teste
+*.log
+load_test_report_*.json
+
+# Dependências vendorized
+/vendor/
+
+# Arquivos temporários
+/tmp/
+*.tmp

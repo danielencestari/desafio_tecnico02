@@ -1,0 +1,35 @@
+# Git
+.git
+.gitignore
+
+# Documentação
+README.md
+*.md
+
+# Arquivos de desenvolvimento
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs e relatórios
+*.log
+load_test_report_*.json
+
+# Arquivos temporários
+/tmp/
+*.tmp
+
+# Binários locais
+/load-tester
+*.exe
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+
+# Diretórios de teste
+tests/
+
+# Diretório cursor
+.cursor/

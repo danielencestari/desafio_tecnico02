@@ -1,0 +1,25 @@
+version: '3.8'
+
+services:
+  load-tester:
+    build: .
+    image: load-tester:latest
+    container_name: load-tester
+    volumes:
+      # Mapear diretório local para salvar relatórios
+      - ./reports:/app/reports
+    environment:
+      - TZ=America/Sao_Paulo
+    # Exemplo de comando (sobrescrever via CLI)
+    command: ["--url=http://httpbin.org/get", "--requests=100", "--concurrency=10"]
+    
+  # Serviço de exemplo para testes locais
+  test-server:
+    image: kennethreitz/httpbin
+    container_name: test-server
+    ports:
+      - "8080:80"
+    
+networks:
+  default:
+    name: load-tester-network
